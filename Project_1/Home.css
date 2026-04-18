@@ -1,0 +1,136 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 50px;
+
+  background: rgba(0, 0, 0, 0.2); /* شفافية من غير ضبابية */
+  /* احذف السطر ده لو موجود */
+  backdrop-filter: none;
+
+  color: white;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 150px; /* كبرنا اللوجو */
+  height: auto;
+  display: block;
+}
+
+/* Menu */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+
+  width: 40%;
+  margin: 0 auto;
+}
+
+.navbar ul li {
+  margin: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #00c3ff;
+}
+
+/* Hero Section */
+.home {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Background Image */
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  z-index: 1;
+}
+
+/* Dark Overlay */
+.home::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  top: 0;
+  left: 0;
+
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 2;
+}
+
+/* Content */
+.content {
+  position: relative;
+  z-index: 3;
+
+  color: white;
+  text-align: center;
+
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+}
+
+.content button {
+  padding: 12px 25px;
+  font-size: 1rem;
+
+  background: #00c3ff;
+  border: none;
+  border-radius: 5px;
+
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.content button:hover {
+  background: #009ec3;
+}

@@ -1,0 +1,126 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: none;
+  color: white;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 40%;
+  margin: 0 auto;
+}
+
+.navbar ul li {
+  margin: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #00c3ff;
+}
+
+/* ✅ About Section */
+.about {
+  padding: 100px 50px 80px; /* ✅ padding-top كبير علشان الـ navbar */
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Text Side */
+.about-text {
+  flex: 1;
+}
+
+.about-text h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* ✅ Fix: list تحت بعض مش جنب بعض */
+.about-text ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column; /* ✅ هذا السطر هو الحل */
+}
+
+.about-text ul li {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.about-text ul li:hover {
+  color: #00c3ff;
+}
+
+/* Image Side */
+.about-image {
+  flex: 1;
+}
+
+/* ✅ Fix: لو الصورة مش شايلة، بيظهر placeholder */
+.about-image img {
+  width: 100%;
+  height: 350px;
+  border-radius: 10px;
+  display: block;
+  object-fit: cover;
+  background-color: #ddd;
+}

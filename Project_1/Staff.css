@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: none;
+  color: white;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 40%;
+  margin: 0 auto;
+}
+
+.navbar ul li {
+  margin: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #00c3ff;
+}
+
+/* Staff Section */
+.staff {
+  padding: 120px 50px 80px;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.staff h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.staff-subtitle {
+  font-size: 1.1rem;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.staff-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* الكارت الكبير */
+.staff-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 500px;
+  transition: 0.3s;
+}
+
+.staff-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* مكان الصورة */
+.staff-image {
+  width: 100%;
+  height: 300px;
+  background-color: #ddd;
+  overflow: hidden;
+}
+
+.staff-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* المعلومات */
+.staff-info {
+  padding: 30px;
+  text-align: center;
+}
+
+.staff-info h3 {
+  font-size: 1.6rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.staff-role {
+  font-size: 1rem;
+  color: #00c3ff;
+  margin-bottom: 15px;
+}
+
+.staff-info hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin-bottom: 15px;
+}
+
+.staff-desc {
+  font-size: 0.95rem;
+  color: #777;
+  line-height: 1.7;
+}
